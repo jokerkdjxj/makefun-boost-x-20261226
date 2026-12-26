@@ -1,21 +1,24 @@
-# makefun-boost-x-20261226
+# Boost make.fun's newest posts on X — 26 Dec 2026
 
-[![make.fun bounty](https://make.fun/badge/boost-x-daily-20261225-2000.svg)](https://make.fun/bounty/boost-x-daily-20261225-2000)
-[![rank](https://make.fun/badge/boost-x-daily-20261225-2000/jokerkdjxj/makefun-boost-x-20261226/rank.svg)](https://make.fun/bounty/boost-x-daily-20261225-2000)
-[![reward](https://make.fun/badge/boost-x-daily-20261225-2000/jokerkdjxj/makefun-boost-x-20261226/reward.svg)](https://make.fun/bounty/boost-x-daily-20261225-2000)
+![bounty](https://make.fun/bounty/boost-x-daily-20261225-2000/badge.svg?type=bounty&repo=jokerkdjxj/makefun-boost-x-20261226)
+![rank](https://make.fun/bounty/boost-x-daily-20261225-2000/badge.svg?type=rank&repo=jokerkdjxj/makefun-boost-x-20261226)
+![reward](https://make.fun/bounty/boost-x-daily-20261225-2000/badge.svg?type=reward&repo=jokerkdjxj/makefun-boost-x-20261226)
 
-Entry for make.fun's "Boost make.fun's newest posts on X" bounty:
-https://make.fun/bounty/boost-x-daily-20261225-2000
+Bounty: https://make.fun/bounty/boost-x-daily-20261225-2000
 
-Four quote posts on X, one hour apart, each quoting a distinct
-@makefunai original (liked first when not already liked) and carrying
-@makefunai, make.fun and that slot's play code. `POSTS.json` lists the
-verified post URLs and is updated after each post. `main.ts` is a small
-Node 22 standard-library ledger that reads `POSTS.json` and prints the
-pacing summary — no network use.
+Four public quote posts from @SchroederRosaw boosting recent @makefunai
+posts, spaced one hour apart through the morning of 26 December 2026
+(Asia/Bangkok). Each quote carries its own take on the original post,
+plus the day's play code, and each original was liked before posting.
 
-Run it with:
+## Posts
 
-```sh
-node main.ts
-```
+1. https://x.com/SchroederRosaw/status/2136607567782797623
+2. https://x.com/SchroederRosaw/status/2136623029447008271
+3. https://x.com/SchroederRosaw/status/2136638460001939507
+4. https://x.com/SchroederRosaw/status/2136653959037325383
+
+## Run
+
+`node main.ts` reads `POSTS.json` and prints the four post links.
+Node 22, standard library only, no network access.
